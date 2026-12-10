@@ -5,5 +5,13 @@ package exercises
 //
 // TODO
 func TemperatureLabel(celsius int) string {
+	// Hinweis:
+	// Prüfen Sie mittels `if`-Anweisungen nacheinander, ob die gegebene
+	// Temperatur kleiner als 0 ist, dann kleiner als 20.
+	// - Falls sie kleiner als 0 ist, nutzen Sie `return`,
+	//   um die Funktion mit dem Rückgabewert "freezing" zu beenden.
+	// - Falls sie kleiner als 20 ist, liefern Sie "cold".
+	// - Falls keine der Bedingungen zutrifft, liefern Sie "warm".
+
 	return ""
 }
